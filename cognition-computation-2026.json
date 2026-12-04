@@ -854,6 +854,11 @@
           "title": "Kanwisher, Khosla, and Dobs (2023), &ldquo;Using Artificial Neural Networks to Ask &lsquo;Why&rsquo; Questions of Minds and Brains&rdquo;",
           "url": "docs/cc2026/kanwisher-khosla-dobs-2023-why-questions.pdf",
           "note": "The whole article (PDF; <i>Trends in Neurosciences</i> 46: 240&ndash;254). Background for session 4: networks trained on different tasks as a way of asking why the brain is organized as it is &mdash; for instance, why face recognition has a system of its own."
+        },
+        {
+          "title": "Ortony, Clore, and Collins (1988), <i>The Cognitive Structure of Emotions</i>",
+          "url": "docs/cc2026/ortony-clore-collins-1988-cognitive-structure-of-emotions.pdf",
+          "note": "The whole book (PDF; Cambridge University Press)."
         }
       ]
     },
