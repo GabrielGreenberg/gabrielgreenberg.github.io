@@ -623,8 +623,9 @@
           "year": "2018",
           "title": "Generalization without Systematicity: On the Compositional Skills of Sequence-to-Sequence Recurrent Networks",
           "style": "quotes",
-          "detail": ", <i>ICML</i> (selections)",
-          "url": "docs/cc2026/lake-baroni-2018-generalization-without-systematicity.pdf"
+          "detail": ", <i>ICML</i>",
+          "url": "docs/cc2026/lake-baroni-2018-generalization-without-systematicity.pdf",
+          "tag": "recommended"
         },
         {
           "author": "Lake and Baroni",
@@ -632,15 +633,16 @@
           "title": "Human-Like Systematic Generalization through a Meta-Learning Neural Network",
           "style": "quotes",
           "detail": ", <i>Nature</i> 623: 115&ndash;121",
-          "url": "docs/cc2026/lake-baroni-2023-meta-learning.pdf"
+          "url": "docs/cc2026/lake-baroni-2023-meta-learning.pdf",
+          "tag": "recommended"
         },
         {
           "author": "Goodale and Mascarenhas",
           "year": "2026",
           "title": "Fodor and Pylyshyn's Systematicity Challenge Still Stands",
           "style": "quotes",
-          "detail": " (selections)",
-          "url": "docs/cc2026/goodale-mascarenhas-2026-systematicity.pdf"
+          "url": "docs/cc2026/goodale-mascarenhas-2026-systematicity.pdf",
+          "tag": "recommended"
         },
         {
           "author": "Mahowald, Ivanova, et al.",
