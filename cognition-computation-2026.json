@@ -546,7 +546,12 @@
       "number": 9,
       "title": "Case Study: Transformer Architecture",
       "date": "12/3",
-      "handouts": [],
+      "handouts": [
+        {
+          "label": "Handout",
+          "url": "docs/cc2026/w9-transformer-architecture-handout.pdf"
+        }
+      ],
       "readings": [
         {
           "author": "Blank",
