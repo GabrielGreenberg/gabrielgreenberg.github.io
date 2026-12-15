@@ -609,7 +609,12 @@
       "number": 10,
       "title": "Distributed Thought",
       "date": "12/10",
-      "handouts": [],
+      "handouts": [
+        {
+          "label": "Handout",
+          "url": "docs/cc2026/w10-distributed-thought-handout.pdf"
+        }
+      ],
       "readings": [
         {
           "author": "Fodor and Pylyshyn",
